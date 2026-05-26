@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="S6JCZ.Vista.vEstudiante"
+             Title="vEstudiante"
+             BackgroundColor="White">
+
+    <VerticalStackLayout Spacing="15" 
+                         Padding="20">
+
+        <Label 
+            Text="Welcome Estudiantes"
+            FontSize="20"
+            TextColor="Blue"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <VerticalStackLayout Spacing="0">
+
+            <Grid ColumnDefinitions="*, *, *, *" BackgroundColor="Black" Padding="1">
+                <BoxView BackgroundColor="Yellow" Grid.Column="0"/>
+                <Label Text="Codigo" FontAttributes="Bold" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="0"/>
+
+                <BoxView BackgroundColor="Yellow" Grid.Column="1"/>
+                <Label Text="Nombre" FontAttributes="Bold" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="1"/>
+
+                <BoxView BackgroundColor="Yellow" Grid.Column="2"/>
+                <Label Text="Apellido" FontAttributes="Bold" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="2"/>
+
+                <BoxView BackgroundColor="Yellow" Grid.Column="3"/>
+                <Label Text="Edad" FontAttributes="Bold" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="3"/>
+            </Grid>
+
+            <ListView x:Name="listaEstudiantes" HasUnevenRows="True" SeparatorVisibility="None" SelectionMode="None">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <ViewCell>
+                            <Grid ColumnDefinitions="*, *, *, *" BackgroundColor="Black" Margin="0,0,0,0" Padding="1,0,1,1">
+
+                                <BoxView BackgroundColor="White" Grid.Column="0"/>
+                                <Label Text="{Binding codigo}" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="0"/>
+
+                                <BoxView BackgroundColor="White" Grid.Column="1"/>
+                                <Label Text="{Binding nombre}" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="1"/>
+
+                                <BoxView BackgroundColor="White" Grid.Column="2"/>
+                                <Label Text="{Binding apellido}" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="2"/>
+
+                                <BoxView BackgroundColor="White" Grid.Column="3"/>
+                                <Label Text="{Binding edad}" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="3"/>
+
+                            </Grid>
+                        </ViewCell>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
