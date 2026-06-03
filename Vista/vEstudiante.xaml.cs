@@ -23,4 +23,15 @@ public partial class vEstudiante : ContentPage
 		listaEstudiantes.ItemsSource = _estud;
         get();
     }
+
+    private void btnAgregar_Clicked(object sender, EventArgs e)
+    {
+		Navigation.PushAsync(new vAgregarEstudiante());
+    }
+
+    private void listaEstudiantes_ItemSelected(object sender, SelectedItemChangedEventArgs e)
+    {
+		var objEstudiante = (Estudiante)e.SelectedItem;
+		Navigation.PushAsync(new vActEli(objEstudiante));
+    }
 }

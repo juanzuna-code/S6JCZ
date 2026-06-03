@@ -30,7 +30,7 @@
                 <Label Text="Edad" FontAttributes="Bold" HorizontalOptions="Center" VerticalOptions="Center" TextColor="Black" Padding="5" Grid.Column="3"/>
             </Grid>
 
-            <ListView x:Name="listaEstudiantes" HasUnevenRows="True" SeparatorVisibility="None" SelectionMode="None">
+            <ListView x:Name="listaEstudiantes"  ItemSelected="listaEstudiantes_ItemSelected">
                 <ListView.ItemTemplate>
                     <DataTemplate>
                         <ViewCell>
@@ -53,6 +53,11 @@
                     </DataTemplate>
                 </ListView.ItemTemplate>
             </ListView>
+            <Button x:Name="btnAgregar" 
+                    Text="Agregar Estudiante" 
+                    FontSize="18" BackgroundColor="#007ACC"
+                    TextColor="White" Margin="0,20,0,0" 
+                    Clicked="btnAgregar_Clicked"/>
         </VerticalStackLayout>
     </VerticalStackLayout>
 </ContentPage>

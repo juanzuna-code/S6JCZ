@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="S6JCZ.Vista.vActEli">
+    <VerticalStackLayout
+    Padding="15"
+    Margin="20">
+        <Label 
+        Text="Actualizar / Eliminar Estudiante"
+        VerticalOptions="Center" 
+        FontSize="22"
+        HorizontalOptions="Center" />
+        <Grid RowSpacing="10" ColumnSpacing="10">
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <Label Text="Codigo:"
+               FontSize="18"
+               VerticalOptions="Center"
+               Grid.Row="0" 
+               Grid.Column="0"/>
+            <Entry x:Name="txtCodigo"
+               IsReadOnly="True"
+               Placeholder="Ingresa Codigo"
+               Grid.Row="0"
+               Grid.Column="1"/>    
+            <Label Text="Nombre:"
+               FontSize="18"
+               VerticalOptions="Center"
+               Grid.Row="1" 
+               Grid.Column="0"/>
+            <Entry x:Name="txtNombre"
+               Placeholder="Ingresa Nombre"
+               Grid.Row="1"
+               Grid.Column="1"/>
+            <Label Text="Apellido:"
+               FontSize="18"
+               VerticalOptions="Center"
+               Grid.Row="2"
+               Grid.Column="0"/>
+            <Entry x:Name="txtApellido"
+               Placeholder="Ingresa Apellido"
+               Grid.Row="2"
+               Grid.Column="1"/>
+            <Label Text="Edad:"
+               FontSize="18"
+               VerticalOptions="Center"
+               Grid.Row="3"
+               Grid.Column="0"/>
+            <Entry x:Name="txtEdad"
+                   MaxLength="2"
+                   Placeholder="Ingresa Edad"
+                   Grid.Row="3" 
+                   Grid.Column="1"/>
+        <Button x:Name="btnActualizar"
+               Text="Actualizar Estudiante"
+               FontSize="18"
+               BackgroundColor="#007ACC"
+               TextColor="White"
+               Margin="0,20,0,0"
+               Grid.Row="4"
+               Grid.Column="0"
+               Clicked="btnActualizar_Clicked"/>
+        <Button x:Name="btnEliminar"
+               Text="Eliminar Estudiante"
+               FontSize="18"
+               BackgroundColor="#FF0000"
+               TextColor="White"
+               Margin="0,20,0,0"
+               Grid.Row="4"
+               Grid.Column="1"
+               Clicked="btnEliminar_Clicked"/>
+
+        </Grid>
+        
+    </VerticalStackLayout>
+</ContentPage>

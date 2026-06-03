@@ -11,7 +11,7 @@ namespace S6JCZ
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            return new Window(new Vista.vEstudiante());
+            return new Window( new NavigationPage(new Vista.vEstudiante()));
         }
     }
 }
